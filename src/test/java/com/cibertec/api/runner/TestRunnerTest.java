@@ -8,9 +8,9 @@ import io.cucumber.junit.CucumberOptions;
 
 @RunWith(CucumberWithSerenity.class)
 @CucumberOptions(
-    features = "src/test/resources/features",
-    glue = "com.cibertec.api.steps",
-    plugin = {"pretty"}
+        features = "src/test/resources/features",
+        glue = "com.cibertec.api.steps",
+        snippets = CucumberOptions.SnippetType.CAMELCASE
 )
 public class TestRunnerTest {
 }
